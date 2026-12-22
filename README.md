@@ -91,6 +91,8 @@ Laws change. If a row is out of date, please open an issue with the citation.
 
 ## Reuse
 
+Permanent copy with a DOI: [10.5281/zenodo.25531878](https://doi.org/10.5281/zenodo.25531878)
+
 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/): use it for anything, with credit and a link to https://waterdamagerepair.now/insurance/claim-deadlines
 
 Published by [WaterDamageRepair.Now](https://waterdamagerepair.now/), which publishes water damage costs by city and connects homeowners with cleanup companies by phone.
