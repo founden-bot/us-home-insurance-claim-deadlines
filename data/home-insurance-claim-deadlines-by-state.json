@@ -1,0 +1,1450 @@
+{
+ "title": "Home insurance claim deadlines by US state",
+ "read_on": "2026-12-22",
+ "license": "CC-BY-4.0",
+ "source_page": "https://waterdamagerepair.now/insurance/claim-deadlines",
+ "states": [
+  {
+   "state": "Alabama",
+   "state_code": "AL",
+   "acknowledge": {
+    "days": 15,
+    "day_type": "days",
+    "counted_from": "you notify the insurer of your claim",
+    "law": "Ala. Admin. Code r. 482-1-125-.06(1)",
+    "law_url": "https://www.law.cornell.edu/regulations/alabama/Ala-Admin-Code-r-482-1-125-.06",
+    "law_words": "shall, within fifteen (15) days, acknowledge the receipt of such notice unless payment is made within that period of time"
+   },
+   "accept_or_deny": {
+    "days": 30,
+    "day_type": "days",
+    "counted_from": "it receives your completed proof of loss",
+    "law": "Ala. Admin. Code r. 482-1-125-.07(1)",
+    "law_url": "https://www.law.cornell.edu/regulations/alabama/Ala-Admin-Code-r-482-1-125-.07",
+    "law_words": "Within thirty (30) days, or the number of days specified in the policy, after receipt by the insurer of properly executed proofs of loss"
+   },
+   "pay": {
+    "days": 30,
+    "day_type": "days",
+    "counted_from": "liability, amount and needed documents are settled",
+    "law": "Ala. Admin. Code r. 482-1-125-.07(6)",
+    "law_url": "https://www.law.cornell.edu/regulations/alabama/Ala-Admin-Code-r-482-1-125-.07",
+    "law_words": "The insurer shall tender payment within thirty (30) days or the time specified in the policy, after accepting liability, reaching an agreement on the amount of the claim"
+   },
+   "regulator": {
+    "name": "Alabama Department of Insurance",
+    "phone": "800-433-3966",
+    "url": "https://aldoi.gov/contactus.aspx"
+   },
+   "note": "Your policy can set a different number of days to decide and to pay, and the insurer may take longer to decide if it tells you why within that time.",
+   "page": "https://waterdamagerepair.now/water-damage-restoration/alabama"
+  },
+  {
+   "state": "Alaska",
+   "state_code": "AK",
+   "acknowledge": {
+    "days": 10,
+    "day_type": "working days",
+    "counted_from": "it is notified of your claim",
+    "law": "3 AAC 26.040(a)(1)",
+    "law_url": "https://www.akleg.gov/basis/aac.asp?media=print&secStart=3.26.040&secEnd=3.26.070",
+    "law_words": "within 10 working days after receipt of notification of a claim, give written acknowledgement to the first-party claimant"
+   },
+   "accept_or_deny": {
+    "days": 15,
+    "day_type": "working days",
+    "counted_from": "it receives your proof of loss",
+    "law": "3 AAC 26.070(a)(1)",
+    "law_url": "https://www.akleg.gov/basis/aac.asp?media=print&secStart=3.26.040&secEnd=3.26.070",
+    "law_words": "shall advise a first-party claimant in writing of the acceptance or denial of the claim within 15 working days after receipt of a properly executed statement of claim, proof of loss"
+   },
+   "pay": {
+    "days": 30,
+    "day_type": "working days",
+    "counted_from": "it receives your proof of loss",
+    "law": "3 AAC 26.070(a)(2)",
+    "law_url": "https://www.akleg.gov/basis/aac.asp?media=print&secStart=3.26.040&secEnd=3.26.070",
+    "law_words": "shall, within 30 working days after receipt of a properly executed statement of claim, proof of loss, or other acceptable evidence of loss, pay those portions of the claim not in dispute"
+   },
+   "regulator": {
+    "name": "Alaska Division of Insurance",
+    "phone": "907-269-7900",
+    "url": "https://www.commerce.alaska.gov/web/portals/11/pub/Consumers/complaint-form.pdf"
+   },
+   "note": "The payment deadline covers the parts of the claim not in dispute, your policy can set a different time to decide, and the insurer may take longer if it tells you why in writing.",
+   "page": "https://waterdamagerepair.now/water-damage-restoration/alaska"
+  },
+  {
+   "state": "Arizona",
+   "state_code": "AZ",
+   "acknowledge": {
+    "days": 10,
+    "day_type": "working days",
+    "counted_from": "it is notified of your claim",
+    "law": "Ariz. Admin. Code R20-6-801(E)(1)",
+    "law_url": "https://www.law.cornell.edu/regulations/arizona/Ariz-Admin-Code-SS-R20-6-801",
+    "law_words": "Every insurer, upon receiving notification of a claim shall, within 10 working days, acknowledge the receipt of the notice"
+   },
+   "accept_or_deny": {
+    "days": 15,
+    "day_type": "working days",
+    "counted_from": "it receives your completed proof of loss",
+    "law": "Ariz. Admin. Code R20-6-801(G)(1)(a)",
+    "law_url": "https://www.law.cornell.edu/regulations/arizona/Ariz-Admin-Code-SS-R20-6-801",
+    "law_words": "Within 15 working days after receipt by the insurer of properly executed proofs of loss, the first party claimant shall be advised of the acceptance or denial"
+   },
+   "pay": {
+    "days": 30,
+    "day_type": "days",
+    "counted_from": "it receives an acceptable, complete proof of loss",
+    "law": "A.R.S. § 20-462(A)",
+    "law_url": "https://www.azleg.gov/ars/20/00462.htm",
+    "law_words": "any first party claim not paid within thirty days after the receipt of an acceptable proof of loss by the insurer which contains all information necessary for claim adjudication shall be required to pay interest"
+   },
+   "regulator": {
+    "name": "Arizona Department of Insurance and Financial Institutions",
+    "phone": "602-364-2499",
+    "url": "https://difi.az.gov/faq"
+   },
+   "note": "The insurer may take longer to decide if it tells you why, and a claim paid after 30 days earns interest.",
+   "page": "https://waterdamagerepair.now/water-damage-restoration/arizona"
+  },
+  {
+   "state": "Arkansas",
+   "state_code": "AR",
+   "acknowledge": {
+    "days": 15,
+    "day_type": "working days",
+    "counted_from": "it is notified of your claim",
+    "law": "Ark. Ins. Rule 43, § 7(a)",
+    "law_url": "https://www.law.cornell.edu/regulations/arkansas/054-00-15-Ark-Code-R-SS-005",
+    "law_words": "notification of a claim shall, within fifteen (15) working days, acknowledge the receipt of such notice"
+   },
+   "accept_or_deny": {
+    "days": 15,
+    "day_type": "working days",
+    "counted_from": "it receives your completed proof of loss",
+    "law": "Ark. Ins. Rule 43, § 9(a)(1)",
+    "law_url": "https://www.law.cornell.edu/regulations/arkansas/054-00-15-Ark-Code-R-SS-005",
+    "law_words": "Within fifteen (15) working days after receipt by the insurer of properly executed proofs of loss, the first party claimant shall be advised of the acceptance or denial"
+   },
+   "pay": {
+    "days": 10,
+    "day_type": "working days",
+    "counted_from": "your claim is processed and ready for payment",
+    "law": "Ark. Ins. Rule 43, § 9(f)",
+    "law_url": "https://www.law.cornell.edu/regulations/arkansas/054-00-15-Ark-Code-R-SS-005",
+    "law_words": "deliver claim checks or drafts to claimants within ten (10) working days after the claims are processed, all claim investigations are completed"
+   },
+   "regulator": {
+    "name": "Arkansas Insurance Department",
+    "phone": "800-852-5494",
+    "url": "https://insurance.arkansas.gov/pages/consumer-services/"
+   },
+   "note": "The insurer may take longer to decide if it tells you in writing why it needs more time.",
+   "page": "https://waterdamagerepair.now/water-damage-restoration/arkansas"
+  },
+  {
+   "state": "California",
+   "state_code": "CA",
+   "acknowledge": {
+    "days": 15,
+    "day_type": "days",
+    "counted_from": "it receives notice of your claim",
+    "law": "Cal. Code Regs. tit. 10, § 2695.5(e)",
+    "law_url": "https://www.law.cornell.edu/regulations/california/10-CCR-2695.5",
+    "law_words": "Upon receiving notice of claim, every insurer shall immediately, but in no event more than fifteen (15) calendar days later"
+   },
+   "accept_or_deny": {
+    "days": 40,
+    "day_type": "days",
+    "counted_from": "it receives your proof of claim",
+    "law": "Cal. Code Regs. tit. 10, § 2695.7(b)",
+    "law_url": "https://www.law.cornell.edu/regulations/california/10-CCR-2695.7",
+    "law_words": "immediately, but in no event more than forty (40) calendar days later, accept or deny the claim, in whole or in part"
+   },
+   "pay": {
+    "days": 30,
+    "day_type": "days",
+    "counted_from": "it accepts your claim",
+    "law": "Cal. Code Regs. tit. 10, § 2695.7(h)",
+    "law_url": "https://www.law.cornell.edu/regulations/california/10-CCR-2695.7",
+    "law_words": "more than thirty (30) calendar days later, tender payment or otherwise take action to perform its claim obligation"
+   },
+   "regulator": {
+    "name": "California Department of Insurance",
+    "phone": "800-927-4357",
+    "url": "https://www.insurance.ca.gov/0500-about-us/05-Contact/"
+   },
+   "note": "The insurer may take more than 40 days if it tells you in writing what it still needs, and must update you every 30 days.",
+   "page": "https://waterdamagerepair.now/water-damage-restoration/california"
+  },
+  {
+   "state": "Colorado",
+   "state_code": "CO",
+   "acknowledge": null,
+   "accept_or_deny": {
+    "days": 60,
+    "day_type": "days",
+    "counted_from": "it receives a valid and complete claim",
+    "law": "3 CCR 702-5, Reg. 5-1-14, § 4.A",
+    "law_url": "https://www.sos.state.co.us/CCR/GenerateRulePdf.do?ruleVersionId=11592&fileName=3+CCR+702-5",
+    "law_words": "shall make a decision on claims and/or pay benefits due under the policy within sixty (60) days after receipt of a valid and complete claim"
+   },
+   "pay": {
+    "days": 60,
+    "day_type": "days",
+    "counted_from": "it receives a valid and complete claim",
+    "law": "3 CCR 702-5, Reg. 5-1-14, § 4.A",
+    "law_url": "https://www.sos.state.co.us/CCR/GenerateRulePdf.do?ruleVersionId=11592&fileName=3+CCR+702-5",
+    "law_words": "shall make a decision on claims and/or pay benefits due under the policy within sixty (60) days after receipt of a valid and complete claim"
+   },
+   "regulator": {
+    "name": "Colorado Division of Insurance",
+    "phone": "800-930-3745",
+    "url": "https://doi.colorado.gov/for-consumers/file-a-complaint"
+   },
+   "note": "The 60 days do not apply while there is a reasonable dispute, such as information still missing or an appraisal under way.",
+   "page": "https://waterdamagerepair.now/water-damage-restoration/colorado"
+  },
+  {
+   "state": "Connecticut",
+   "state_code": "CT",
+   "acknowledge": null,
+   "accept_or_deny": null,
+   "pay": null,
+   "regulator": {
+    "name": "Connecticut Insurance Department",
+    "phone": "800-203-3447",
+    "url": "https://portal.ct.gov/cid"
+   },
+   "note": "For fire losses only, the state's standard fire policy makes payment due 30 days after proof of loss and agreement on the amount.",
+   "page": "https://waterdamagerepair.now/water-damage-restoration/connecticut"
+  },
+  {
+   "state": "Delaware",
+   "state_code": "DE",
+   "acknowledge": {
+    "days": 15,
+    "day_type": "working days",
+    "counted_from": "it receives your communication about a claim",
+    "law": "18 Del. Admin. Code 902-3.1.2",
+    "law_url": "https://regulations.delaware.gov/AdminCode/title18/900/902",
+    "law_words": "Failing to acknowledge and respond within 15 working days, upon receipt by the insurer, to communications with respect to claims"
+   },
+   "accept_or_deny": {
+    "days": 30,
+    "day_type": "days",
+    "counted_from": "it receives your proof of loss",
+    "law": "18 Del. Admin. Code 902-3.1.5",
+    "law_url": "https://regulations.delaware.gov/AdminCode/title18/900/902",
+    "law_words": "within 30 days after proof of loss statements have been received by the insurer"
+   },
+   "pay": {
+    "days": 30,
+    "day_type": "days",
+    "counted_from": "settlement, or complete documents and finished investigation",
+    "law": "18 Del. Admin. Code 903-5.1",
+    "law_url": "https://regulations.delaware.gov/AdminCode/title18/900/903",
+    "law_words": "prompt payment is defined as remittance of the check or electronic payment within 30 days from any one of the following dates"
+   },
+   "regulator": {
+    "name": "Delaware Department of Insurance",
+    "phone": "800-282-8611",
+    "url": "https://insurance.delaware.gov/services/filecomplaint/"
+   },
+   "note": "Instead of accepting or denying within 30 days, the insurer may tell you in writing why it cannot yet.",
+   "page": "https://waterdamagerepair.now/water-damage-restoration/delaware"
+  },
+  {
+   "state": "District of Columbia",
+   "state_code": "DC",
+   "acknowledge": null,
+   "accept_or_deny": null,
+   "pay": null,
+   "regulator": {
+    "name": "Department of Insurance, Securities and Banking",
+    "phone": "202-727-8000",
+    "url": "https://disb.dc.gov/"
+   },
+   "note": null,
+   "page": "https://waterdamagerepair.now/water-damage-restoration/district-of-columbia"
+  },
+  {
+   "state": "Florida",
+   "state_code": "FL",
+   "acknowledge": {
+    "days": 7,
+    "day_type": "days",
+    "counted_from": "you contact the insurer about your claim",
+    "law": "Fla. Stat. § 627.70131(1)(a)",
+    "law_url": "http://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0600-0699/0627/Sections/0627.70131.html",
+    "law_words": "the insurer shall, within 7 calendar days, review and acknowledge receipt of such communication"
+   },
+   "accept_or_deny": {
+    "days": 60,
+    "day_type": "days",
+    "counted_from": "it receives notice of your claim",
+    "law": "Fla. Stat. § 627.70131(7)(a)",
+    "law_url": "http://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0600-0699/0627/Sections/0627.70131.html",
+    "law_words": "Within 60 days after an insurer receives notice of an initial, reopened, or supplemental property insurance claim from a policyholder, the insurer shall pay or deny such claim"
+   },
+   "pay": {
+    "days": 60,
+    "day_type": "days",
+    "counted_from": "it receives notice of your claim",
+    "law": "Fla. Stat. § 627.70131(7)(a)",
+    "law_url": "http://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0600-0699/0627/Sections/0627.70131.html",
+    "law_words": "Within 60 days after an insurer receives notice of an initial, reopened, or supplemental property insurance claim from a policyholder, the insurer shall pay or deny such claim"
+   },
+   "regulator": {
+    "name": "Florida Department of Financial Services",
+    "phone": "877-693-5236",
+    "url": "https://myfloridacfo.com/division/consumers/needourhelp"
+   },
+   "note": "The clock pauses during mediation or while you are late with requested information, and a declared emergency can add up to 30 days.",
+   "page": "https://waterdamagerepair.now/water-damage-restoration/florida"
+  },
+  {
+   "state": "Georgia",
+   "state_code": "GA",
+   "acknowledge": null,
+   "accept_or_deny": null,
+   "pay": null,
+   "regulator": {
+    "name": "Office of Commissioner of Insurance and Safety Fire",
+    "phone": "800-656-2298",
+    "url": "https://oci.georgia.gov/file-consumer-insurance-complaint"
+   },
+   "note": "Georgia's rule on claim deadlines is written for car policies. For a home claim, an insurer that refuses in bad faith to pay within 60 days of your demand can owe you a penalty and your attorney's fees (O.C.G.A. § 33-4-6).",
+   "page": "https://waterdamagerepair.now/water-damage-restoration/georgia"
+  },
+  {
+   "state": "Hawaii",
+   "state_code": "HI",
+   "acknowledge": {
+    "days": 15,
+    "day_type": "working days",
+    "counted_from": "it receives your communication about a claim",
+    "law": "Haw. Rev. Stat. § 431:13-103(a)(11)(B)",
+    "law_url": "https://data.capitol.hawaii.gov/hrscurrent/Vol09_Ch0431-0435H/HRS0431/HRS_0431-0013-0103.htm",
+    "law_words": "failing to respond with reasonable promptness, in no case more than fifteen working days, to communications received from"
+   },
+   "accept_or_deny": null,
+   "pay": {
+    "days": 30,
+    "day_type": "days",
+    "counted_from": "it accepts liability and the amount is undisputed",
+    "law": "Haw. Rev. Stat. § 431:13-103(a)(11)(F)",
+    "law_url": "https://data.capitol.hawaii.gov/hrscurrent/Vol09_Ch0431-0435H/HRS0431/HRS_0431-0013-0103.htm",
+    "law_words": "offer payment within thirty calendar days of affirmation of liability, if the amount of the claim has been determined and is not in dispute"
+   },
+   "regulator": {
+    "name": "Hawaii Insurance Division",
+    "phone": "808-586-2790",
+    "url": "https://cca.hawaii.gov/ins/consumers/filing-a-complaint/"
+   },
+   "note": "Paying means making you an offer to pay, and a claim still open 30 days after you report it must get a written explanation for the delay.",
+   "page": "https://waterdamagerepair.now/water-damage-restoration/hawaii"
+  },
+  {
+   "state": "Idaho",
+   "state_code": "ID",
+   "acknowledge": null,
+   "accept_or_deny": null,
+   "pay": null,
+   "regulator": {
+    "name": "Idaho Department of Insurance",
+    "phone": "800-721-3272",
+    "url": "https://doi.idaho.gov/consumers/"
+   },
+   "note": "If the insurer has not paid what is due within 30 days after your proof of loss and you then sue or arbitrate, it may owe your attorney fees (Idaho Code § 41-1839).",
+   "page": "https://waterdamagerepair.now/water-damage-restoration/idaho"
+  },
+  {
+   "state": "Illinois",
+   "state_code": "IL",
+   "acknowledge": {
+    "days": 15,
+    "day_type": "working days",
+    "counted_from": "you contact it about your claim",
+    "law": "50 Ill. Adm. Code 919.40; 215 ILCS 5/154.6(b)",
+    "law_url": "https://www.law.cornell.edu/regulations/illinois/Ill-Admin-Code-tit-50-SS-919.40",
+    "law_words": "\"Reasonable Promptness\", as used in Section 154.6(b) of the Code, means a maximum of 15 working days from receipt of communication from a claimant or insured."
+   },
+   "accept_or_deny": null,
+   "pay": {
+    "days": 30,
+    "day_type": "days",
+    "counted_from": "it accepts the claim and amount is undisputed",
+    "law": "50 Ill. Adm. Code 919.50(a)",
+    "law_url": "https://www.law.cornell.edu/regulations/illinois/Ill-Admin-Code-tit-50-SS-919.50",
+    "law_words": "shall offer payment within 30 days after affirmation of liability, if the amount of the claim is determined and not in dispute"
+   },
+   "regulator": {
+    "name": "Illinois Department of Insurance",
+    "phone": "866-445-5364",
+    "url": "https://idoi.illinois.gov/consumers.html"
+   },
+   "note": "If a home claim is still unresolved 75 days after you report it, or 25 days after proof of loss if that comes sooner, the insurer must give you a written explanation for the delay (50 Ill. Adm. Code 919.80).",
+   "page": "https://waterdamagerepair.now/water-damage-restoration/illinois"
+  },
+  {
+   "state": "Indiana",
+   "state_code": "IN",
+   "acknowledge": null,
+   "accept_or_deny": null,
+   "pay": null,
+   "regulator": {
+    "name": "Indiana Department of Insurance",
+    "phone": "800-622-4461",
+    "url": "https://www.in.gov/idoi/consumer-services/"
+   },
+   "note": null,
+   "page": "https://waterdamagerepair.now/water-damage-restoration/indiana"
+  },
+  {
+   "state": "Iowa",
+   "state_code": "IA",
+   "acknowledge": {
+    "days": 15,
+    "day_type": "days",
+    "counted_from": "it is told of your claim",
+    "law": "Iowa Admin. Code r. 191-15.42(1)",
+    "law_url": "https://www.law.cornell.edu/regulations/iowa/Iowa-Admin-Code-r-191-15-42",
+    "law_words": "Upon receiving notification of a claim, an insurer shall, within 15 days, acknowledge the receipt of such notice unless payment is made within that period of time."
+   },
+   "accept_or_deny": {
+    "days": 30,
+    "day_type": "days",
+    "counted_from": "it gets your properly completed proof of loss",
+    "law": "Iowa Admin. Code r. 191-15.41(2)",
+    "law_url": "https://www.law.cornell.edu/regulations/iowa/Iowa-Admin-Code-r-191-15-41",
+    "law_words": "Within 30 days after receipt by the insurer of properly executed proofs of loss, the first-party property claimant shall be advised of the acceptance or denial of the claim"
+   },
+   "pay": {
+    "days": 30,
+    "day_type": "days",
+    "counted_from": "it accepts the claim and amount is undisputed",
+    "law": "Iowa Admin. Code r. 191-15.41(6)",
+    "law_url": "https://www.law.cornell.edu/regulations/iowa/Iowa-Admin-Code-r-191-15-41",
+    "law_words": "shall tender payment within 30 days of affirmation of liability, if the amount of the claim is determined and not in dispute"
+   },
+   "regulator": {
+    "name": "Iowa Insurance Division",
+    "phone": "877-955-1212",
+    "url": "https://iid.iowa.gov/about/contact"
+   },
+   "note": "The insurer may take longer to decide if it tells you why within 30 days of your proof of loss and then writes every 45 days, or if it has a documented suspicion of fraud.",
+   "page": "https://waterdamagerepair.now/water-damage-restoration/iowa"
+  },
+  {
+   "state": "Kansas",
+   "state_code": "KS",
+   "acknowledge": {
+    "days": 10,
+    "day_type": "working days",
+    "counted_from": "it is told of your claim",
+    "law": "K.A.R. 40-1-34 (Model Reg. sec. 6(a))",
+    "law_url": "https://insurance.ks.gov/documents/department/regulations-adopted/article-1/40-1-34-attachment1.pdf",
+    "law_words": "Every insurer, upon receiving notification of a claim shall, within ten working days, acknowledge the receipt of such notice unless payment is made within such period of time."
+   },
+   "accept_or_deny": {
+    "days": 15,
+    "day_type": "working days",
+    "counted_from": "it gets your properly completed proof of loss",
+    "law": "K.A.R. 40-1-34 (Model Reg. sec. 8(a))",
+    "law_url": "https://insurance.ks.gov/documents/department/regulations-adopted/article-1/40-1-34-attachment1.pdf",
+    "law_words": "Within fifteen working days after receipt by the insurer of properly executed proofs of loss, the first party claimant shall be advised of the acceptance or denial of the claim"
+   },
+   "pay": {
+    "days": 30,
+    "day_type": "days",
+    "counted_from": "you and the insurer agree on the amount",
+    "law": "K.S.A. 40-2,126",
+    "law_url": "https://ksrevisor.gov/statutes/chapters/ch40/040_002_0126.html",
+    "law_words": "If payment is to be made to the claimant and the same is not paid within 30 calendar days after the amount of the payment is agreed to"
+   },
+   "regulator": {
+    "name": "Kansas Department of Insurance",
+    "phone": "800-432-2484",
+    "url": "https://www.insurance.kansas.gov/"
+   },
+   "note": "The insurer may take longer to decide if it tells you why within 15 working days of your proof of loss and then writes every 45 days.",
+   "page": "https://waterdamagerepair.now/water-damage-restoration/kansas"
+  },
+  {
+   "state": "Kentucky",
+   "state_code": "KY",
+   "acknowledge": {
+    "days": 15,
+    "day_type": "days",
+    "counted_from": "it is told of your claim",
+    "law": "806 KAR 12:095 sec. 5(1)",
+    "law_url": "https://apps.legislature.ky.gov/law/kar/titles/806/012/095/",
+    "law_words": "Every insurer, upon receiving notification of a claim shall, within fifteen (15) days, acknowledge the receipt of the notice unless payment is made within that period of time."
+   },
+   "accept_or_deny": {
+    "days": 30,
+    "day_type": "days",
+    "counted_from": "it gets your proof of loss",
+    "law": "806 KAR 12:095 sec. 6(1)(c)",
+    "law_url": "https://apps.legislature.ky.gov/law/kar/titles/806/012/095/",
+    "law_words": "If the insurer needs more time to determine whether a first-party claim shall be accepted or denied, it shall notify the first-party claimant within thirty (30) calendar days after receipt of the proofs of loss"
+   },
+   "pay": {
+    "days": 30,
+    "day_type": "days",
+    "counted_from": "it gets your notice and proof of claim",
+    "law": "KRS 304.12-235(1)",
+    "law_url": "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=17038",
+    "law_words": "shall be paid to the named insured person or health care provider not more than thirty (30) days from the date upon which notice and proof of claim"
+   },
+   "regulator": {
+    "name": "Kentucky Department of Insurance",
+    "phone": "800-595-6053",
+    "url": "https://insurance.ky.gov/ppc/new_default.aspx?div_id=4"
+   },
+   "note": "The insurer may take longer to decide if it tells you why within 30 days of your proof of loss and then writes every 45 days.",
+   "page": "https://waterdamagerepair.now/water-damage-restoration/kentucky"
+  },
+  {
+   "state": "Louisiana",
+   "state_code": "LA",
+   "acknowledge": {
+    "days": 14,
+    "day_type": "days",
+    "counted_from": "you report the loss (it must start adjusting)",
+    "law": "La. R.S. 22:1892(A)(3)",
+    "law_url": "https://legis.la.gov/Legis/Law.aspx?d=509041",
+    "law_words": "the insurer shall initiate loss adjustment of a property damage claim and of a claim for reasonable medical expenses within fourteen days after notification of loss by the claimant"
+   },
+   "accept_or_deny": {
+    "days": 30,
+    "day_type": "days",
+    "counted_from": "it gets satisfactory proof of loss",
+    "law": "La. R.S. 22:1892(A)(4) and (B)(1)(a)",
+    "law_url": "https://legis.la.gov/Legis/Law.aspx?d=509041",
+    "law_words": "failure to make a written offer to settle any property damage claim, including a third-party claim, within thirty days after receipt of satisfactory proofs of loss"
+   },
+   "pay": {
+    "days": 30,
+    "day_type": "days",
+    "counted_from": "it gets satisfactory proof of loss",
+    "law": "La. R.S. 22:1892(A)(1)",
+    "law_url": "https://legis.la.gov/Legis/Law.aspx?d=509041",
+    "law_words": "shall pay the amount of any claim due any insured within thirty days except as provided in R.S. 22:1892.2, as applicable, after receipt of satisfactory proofs of loss"
+   },
+   "regulator": {
+    "name": "Louisiana Department of Insurance",
+    "phone": "800-259-5300",
+    "url": "https://www.ldi.la.gov/contact-us"
+   },
+   "note": "After a storm or other weather disaster declared an emergency, it has 30 days to start adjusting and, for a home, 60 days after proof of loss to pay (La. R.S. 22:1892.2).",
+   "page": "https://waterdamagerepair.now/water-damage-restoration/louisiana"
+  },
+  {
+   "state": "Maine",
+   "state_code": "ME",
+   "acknowledge": null,
+   "accept_or_deny": null,
+   "pay": {
+    "days": 30,
+    "day_type": "days",
+    "counted_from": "it gets proof of loss and amount is settled",
+    "law": "24-A M.R.S. 2436(1)",
+    "law_url": "https://legislature.maine.gov/statutes/24-A/title24-Asec2436.html",
+    "law_words": "is payable within 30 days after proof of loss is received by the insurer and ascertainment of the loss is made either by written agreement"
+   },
+   "regulator": {
+    "name": "Maine Bureau of Insurance",
+    "phone": "800-300-5000",
+    "url": "https://www.maine.gov/pfr/insurance/home"
+   },
+   "note": "Fire damage claims get 60 days instead of 30, and if the insurer asks in writing for more information within the 30 days, the clock runs from when it receives it.",
+   "page": "https://waterdamagerepair.now/water-damage-restoration/maine"
+  },
+  {
+   "state": "Maryland",
+   "state_code": "MD",
+   "acknowledge": {
+    "days": 15,
+    "day_type": "working days",
+    "counted_from": "it is told of your claim",
+    "law": "COMAR 31.15.07.03B(10)",
+    "law_url": "https://www.law.cornell.edu/regulations/maryland/COMAR-31-15-07-03",
+    "law_words": "Fails, upon receipt of notification of claims, to acknowledge receipt of the notification within 15 working days, unless payment is made within that period of time."
+   },
+   "accept_or_deny": {
+    "days": 15,
+    "day_type": "working days",
+    "counted_from": "it gets completed claim forms or proof",
+    "law": "COMAR 31.15.07.03B(12)",
+    "law_url": "https://www.law.cornell.edu/regulations/maryland/COMAR-31-15-07-03",
+    "law_words": "Fails to affirm or deny coverage of claims within 15 working days after receiving properly completed claim forms or other proofs of loss"
+   },
+   "pay": null,
+   "regulator": {
+    "name": "Maryland Insurance Administration",
+    "phone": "800-492-6116",
+    "url": "https://insurance.maryland.gov/Consumer/Pages/FileAComplaint.aspx"
+   },
+   "note": "The decision limit gives way if your policy sets its own time limit or the insurer is still investigating, in which case it must write you the reason at 45 days and every 45 days after.",
+   "page": "https://waterdamagerepair.now/water-damage-restoration/maryland"
+  },
+  {
+   "state": "Massachusetts",
+   "state_code": "MA",
+   "acknowledge": null,
+   "accept_or_deny": null,
+   "pay": null,
+   "regulator": {
+    "name": "Massachusetts Division of Insurance",
+    "phone": "877-563-4467",
+    "url": "https://www.mass.gov/orgs/division-of-insurance"
+   },
+   "note": "After a fire, the state's standard fire policy gives the insurer 30 days to pay once your sworn statement of loss is in (M.G.L. c. 175, § 99). For other damage the law asks only for prompt handling.",
+   "page": "https://waterdamagerepair.now/water-damage-restoration/massachusetts"
+  },
+  {
+   "state": "Michigan",
+   "state_code": "MI",
+   "acknowledge": {
+    "days": 30,
+    "day_type": "days",
+    "counted_from": "you file the claim (to list the proof needed)",
+    "law": "MCL 500.2006(3)",
+    "law_url": "https://codes.findlaw.com/mi/chapter-500-insurance-code-of-1956/mi-comp-laws-500-2006.html",
+    "law_words": "An insurer shall specify in writing the materials that constitute a satisfactory proof of loss not later than 30 days after receipt of a claim unless the claim is settled within the 30 days."
+   },
+   "accept_or_deny": null,
+   "pay": {
+    "days": 60,
+    "day_type": "days",
+    "counted_from": "it gets your proof of loss",
+    "law": "MCL 500.2006(3)-(4)",
+    "law_url": "https://codes.findlaw.com/mi/chapter-500-insurance-code-of-1956/mi-comp-laws-500-2006.html",
+    "law_words": "considered paid on a timely basis if paid within 60 days after receipt of proof of loss by the insurer."
+   },
+   "regulator": {
+    "name": "Michigan Department of Insurance and Financial Services",
+    "phone": "877-999-6442",
+    "url": "https://www.michigan.gov/difs"
+   },
+   "note": "After 60 days a late payment earns 12% interest a year. For a fire loss, the state's fire policy sets 30 days (MCL 500.2833).",
+   "page": "https://waterdamagerepair.now/water-damage-restoration/michigan"
+  },
+  {
+   "state": "Minnesota",
+   "state_code": "MN",
+   "acknowledge": {
+    "days": 10,
+    "day_type": "business days",
+    "counted_from": "it is told of your claim",
+    "law": "Minn. Stat. 72A.201, subd. 4(1)",
+    "law_url": "https://www.revisor.mn.gov/statutes/cite/72A.201",
+    "law_words": "failing to acknowledge receipt of the notification of the claim within ten business days"
+   },
+   "accept_or_deny": {
+    "days": 30,
+    "day_type": "business days",
+    "counted_from": "it is told of your claim",
+    "law": "Minn. Stat. 72A.201, subd. 4(3)",
+    "law_url": "https://www.revisor.mn.gov/statutes/cite/72A.201",
+    "law_words": "failing to complete its investigation and inform the insured or claimant of acceptance or denial of a claim within 30 business days after receipt of notification of claim unless the investigation cannot be reasonably completed within that time"
+   },
+   "pay": {
+    "days": 5,
+    "day_type": "business days",
+    "counted_from": "it receives your agreement to the settlement",
+    "law": "Minn. Stat. 72A.201, subd. 5(5)",
+    "law_url": "https://www.revisor.mn.gov/statutes/cite/72A.201",
+    "law_words": "failing to issue payment for any amount finally agreed upon in settlement of all or part of any claim within five business days from the receipt of the agreement"
+   },
+   "regulator": {
+    "name": "Minnesota Department of Commerce",
+    "phone": "800-657-3602",
+    "url": "https://mn.gov/commerce/consumer/file-a-complaint/"
+   },
+   "note": "If it cannot finish in time, it must tell you why and when it expects to. Once it has your proof of loss it has 60 business days to decide.",
+   "page": "https://waterdamagerepair.now/water-damage-restoration/minnesota"
+  },
+  {
+   "state": "Mississippi",
+   "state_code": "MS",
+   "acknowledge": null,
+   "accept_or_deny": null,
+   "pay": null,
+   "regulator": {
+    "name": "Mississippi Insurance Department",
+    "phone": "800-562-2957",
+    "url": "https://www.mid.ms.gov/"
+   },
+   "note": null,
+   "page": "https://waterdamagerepair.now/water-damage-restoration/mississippi"
+  },
+  {
+   "state": "Missouri",
+   "state_code": "MO",
+   "acknowledge": {
+    "days": 10,
+    "day_type": "working days",
+    "counted_from": "it is told of your claim",
+    "law": "20 CSR 100-1.030(1)(A)",
+    "law_url": "https://www.law.cornell.edu/regulations/missouri/20-CSR-100-1-030",
+    "law_words": "Sending the first party claimant a written acknowledgment within ten (10) working days of receipt"
+   },
+   "accept_or_deny": {
+    "days": 15,
+    "day_type": "working days",
+    "counted_from": "it gets all the forms it needs",
+    "law": "20 CSR 100-1.050(1)(A)",
+    "law_url": "https://www.law.cornell.edu/regulations/missouri/20-CSR-100-1-050",
+    "law_words": "Within fifteen (15) working days after the submission of all forms necessary to establish the nature and extent of any claim, the first-party claimant shall be advised of the acceptance or denial"
+   },
+   "pay": null,
+   "regulator": {
+    "name": "Missouri Department of Commerce & Insurance",
+    "phone": "800-726-7390",
+    "url": "https://insurance.mo.gov/consumers/"
+   },
+   "note": "The insurer may take longer to decide if it tells you why within those 15 working days and then writes every 45 days.",
+   "page": "https://waterdamagerepair.now/water-damage-restoration/missouri"
+  },
+  {
+   "state": "Montana",
+   "state_code": "MT",
+   "acknowledge": null,
+   "accept_or_deny": {
+    "days": 30,
+    "day_type": "days",
+    "counted_from": "it receives your proof of loss",
+    "law": "Mont. Code § 33-18-232(1)",
+    "law_url": "https://leg.mt.gov/bills/mca/title_0330/chapter_0180/part_0020/section_0320/0330-0180-0020-0320.html",
+    "law_words": "An insurer shall pay or deny a claim within 30 days after receipt of a proof of loss unless the insurer makes a reasonable request for additional information"
+   },
+   "pay": {
+    "days": 30,
+    "day_type": "days",
+    "counted_from": "it receives your proof of loss",
+    "law": "Mont. Code § 33-18-232(1)",
+    "law_url": "https://leg.mt.gov/bills/mca/title_0330/chapter_0180/part_0020/section_0320/0330-0180-0020-0320.html",
+    "law_words": "An insurer shall pay or deny a claim within 30 days after receipt of a proof of loss unless the insurer makes a reasonable request for additional information"
+   },
+   "regulator": {
+    "name": "Montana Commissioner of Securities and Insurance",
+    "phone": "406-444-3525",
+    "url": "https://csimt.gov/contact/"
+   },
+   "note": "The limit becomes 60 days if the insurer reasonably asks for more information, and it may not apply when fraud is suspected and reported.",
+   "page": "https://waterdamagerepair.now/water-damage-restoration/montana"
+  },
+  {
+   "state": "Nebraska",
+   "state_code": "NE",
+   "acknowledge": {
+    "days": 15,
+    "day_type": "days",
+    "counted_from": "you report the claim",
+    "law": "210 Neb. Admin. Code ch. 60, § 006.01",
+    "law_url": "https://www.law.cornell.edu/regulations/nebraska/210-Neb-Admin-Code-ch-60-SS-006",
+    "law_words": "Every insurer, upon receiving notification of a claim shall, within fifteen (15) days, acknowledge the receipt of such notice unless payment is made within that period of time."
+   },
+   "accept_or_deny": {
+    "days": 15,
+    "day_type": "days",
+    "counted_from": "it receives your proof of loss or settlement information",
+    "law": "210 Neb. Admin. Code ch. 60, § 008.01",
+    "law_url": "https://www.law.cornell.edu/regulations/nebraska/210-Neb-Admin-Code-ch-60-SS-008",
+    "law_words": "Within fifteen (15) days after receipt by the insurer of settlement information or a properly executed proof of loss, the claimant shall be advised of the acceptance or denial of the claim"
+   },
+   "pay": {
+    "days": 15,
+    "day_type": "days",
+    "counted_from": "you accept its settlement offer",
+    "law": "210 Neb. Admin. Code ch. 60, § 008.04",
+    "law_url": "https://www.law.cornell.edu/regulations/nebraska/210-Neb-Admin-Code-ch-60-SS-008",
+    "law_words": "The insurer shall tender payment within fifteen (15) days of claimant's acceptance."
+   },
+   "regulator": {
+    "name": "Nebraska Department of Insurance",
+    "phone": "877-564-7323",
+    "url": "https://doi.nebraska.gov/"
+   },
+   "note": "The insurer may take longer to decide if it tells you why within 15 days, then writes again every 30 days.",
+   "page": "https://waterdamagerepair.now/water-damage-restoration/nebraska"
+  },
+  {
+   "state": "Nevada",
+   "state_code": "NV",
+   "acknowledge": {
+    "days": 20,
+    "day_type": "working days",
+    "counted_from": "you report the claim",
+    "law": "NAC 686A.665(1)",
+    "law_url": "https://www.law.cornell.edu/regulations/nevada/NAC-686A-665",
+    "law_words": "Every insurer shall acknowledge the receipt of a claim notice within 20 working days after receipt of the claim notice unless payment of the claim is made within that time."
+   },
+   "accept_or_deny": {
+    "days": 30,
+    "day_type": "working days",
+    "counted_from": "it receives your completed proof of loss",
+    "law": "NAC 686A.675(1)",
+    "law_url": "https://www.law.cornell.edu/regulations/nevada/NAC-686A-675",
+    "law_words": "Within 30 working days after receipt by the insurer of properly executed proofs of loss, the first-party claimant must be advised of the acceptance or denial of the claim"
+   },
+   "pay": {
+    "days": 30,
+    "day_type": "days",
+    "counted_from": "it accepts your claim",
+    "law": "NAC 686A.675(1)",
+    "law_url": "https://www.law.cornell.edu/regulations/nevada/NAC-686A-675",
+    "law_words": "If the claim of the first-party claimant is accepted, the insurer shall pay the claim within 30 days after it is accepted."
+   },
+   "regulator": {
+    "name": "Nevada Division of Insurance",
+    "phone": "888-872-3234",
+    "url": "https://doi.nv.gov/Contact-Us/"
+   },
+   "note": "The insurer may take longer to decide if it tells you why within 30 working days, then writes again every 30 days.",
+   "page": "https://waterdamagerepair.now/water-damage-restoration/nevada"
+  },
+  {
+   "state": "New Hampshire",
+   "state_code": "NH",
+   "acknowledge": {
+    "days": 10,
+    "day_type": "working days",
+    "counted_from": "you report the claim",
+    "law": "N.H. Code Admin. R. Ins 1002.05(b)",
+    "law_url": "https://www.law.cornell.edu/regulations/new-hampshire/N-H-Admin-Code-SS-Ins-1002.05",
+    "law_words": "Every insurer, upon receipt of notice of a claim, shall acknowledge the receipt of such notice to the insured or claimant, within 10 working days"
+   },
+   "accept_or_deny": {
+    "days": 30,
+    "day_type": "days",
+    "counted_from": "you report the claim",
+    "law": "N.H. Code Admin. R. Ins 1002.05(c)",
+    "law_url": "https://www.law.cornell.edu/regulations/new-hampshire/N-H-Admin-Code-SS-Ins-1002.05",
+    "law_words": "within 30 days from the receipt of the notice of claim, the insurer shall make a complete decision regarding coverage, acceptance, denial, or payment of a claim"
+   },
+   "pay": {
+    "days": 5,
+    "day_type": "working days",
+    "counted_from": "you and it agree on the amount",
+    "law": "N.H. Code Admin. R. Ins 1002.05(d)",
+    "law_url": "https://www.law.cornell.edu/regulations/new-hampshire/N-H-Admin-Code-SS-Ins-1002.05",
+    "law_words": "every insurer shall pay all or part of the claim: (1) Within 5 working days from date of agreement with an insured or claimant"
+   },
+   "regulator": {
+    "name": "New Hampshire Insurance Department",
+    "phone": "800-852-3416",
+    "url": "https://www.insurance.nh.gov/consumers"
+   },
+   "note": "The insurer may take longer if it sends you a written delay letter with reasons, then another every 30 days.",
+   "page": "https://waterdamagerepair.now/water-damage-restoration/new-hampshire"
+  },
+  {
+   "state": "New Jersey",
+   "state_code": "NJ",
+   "acknowledge": {
+    "days": 10,
+    "day_type": "working days",
+    "counted_from": "you report the claim",
+    "law": "N.J.A.C. 11:2-17.6(b)",
+    "law_url": "https://www.law.cornell.edu/regulations/new-jersey/N-J-A-C-11-2-17-6",
+    "law_words": "Every insurer, upon receiving notification of claim shall, within 10 working days, acknowledge receipt of such notice unless payment is made within such period of time."
+   },
+   "accept_or_deny": null,
+   "pay": {
+    "days": 30,
+    "day_type": "days",
+    "counted_from": "it receives your completed proof of loss",
+    "law": "N.J.A.C. 11:2-17.7(c)1",
+    "law_url": "https://www.law.cornell.edu/regulations/new-jersey/N-J-A-C-11-2-17-7",
+    "law_words": "30 calendar days from receipt by the insurer of properly executed proofs of loss."
+   },
+   "regulator": {
+    "name": "New Jersey Department of Banking and Insurance",
+    "phone": "800-446-7467",
+    "url": "https://www.nj.gov/dobi/consumer-information/assistance/"
+   },
+   "note": "The insurer may take longer if it sends written reasons within the 30 days and updates every 45 days; an agreed amount is due within 10 working days.",
+   "page": "https://waterdamagerepair.now/water-damage-restoration/new-jersey"
+  },
+  {
+   "state": "New Mexico",
+   "state_code": "NM",
+   "acknowledge": null,
+   "accept_or_deny": null,
+   "pay": {
+    "days": 45,
+    "day_type": "days",
+    "counted_from": "you give it the required proof of loss",
+    "law": "N.M. Stat. § 59A-16-21(B)",
+    "law_url": "https://codes.findlaw.com/nm/chapter-59a-insurance-code/nm-st-sect-59a-16-21.html",
+    "law_words": "fails for a period of forty-five days, after required proof of loss has been furnished, to pay to the person entitled the amount justly due shall be liable for the amount due and unpaid with interest"
+   },
+   "regulator": {
+    "name": "New Mexico Office of Superintendent of Insurance",
+    "phone": "855-427-5674",
+    "url": "https://www.osi.state.nm.us/en/"
+   },
+   "note": "After 45 days the insurer owes interest on the amount justly due, but not on claims in arbitration or a lawsuit.",
+   "page": "https://waterdamagerepair.now/water-damage-restoration/new-mexico"
+  },
+  {
+   "state": "New York",
+   "state_code": "NY",
+   "acknowledge": {
+    "days": 15,
+    "day_type": "business days",
+    "counted_from": "you report the claim",
+    "law": "11 NYCRR 216.4(a) (Regulation 64)",
+    "law_url": "https://www.law.cornell.edu/regulations/new-york/11-NYCRR-216.4",
+    "law_words": "Every insurer, upon notification of a claim, shall, within 15 business days, acknowledge the receipt of such notice."
+   },
+   "accept_or_deny": {
+    "days": 15,
+    "day_type": "business days",
+    "counted_from": "it has your proof of loss and requested documents",
+    "law": "11 NYCRR 216.6(c)",
+    "law_url": "https://www.law.cornell.edu/regulations/new-york/11-NYCRR-216.6",
+    "law_words": "Within 15 business days after receipt by the insurer of a properly executed proof of loss and receipt of all items, statements and forms which the insurer requested from the claimant"
+   },
+   "pay": {
+    "days": 5,
+    "day_type": "business days",
+    "counted_from": "it receives your agreement to the settlement",
+    "law": "11 NYCRR 216.6(f)",
+    "law_url": "https://www.law.cornell.edu/regulations/new-york/11-NYCRR-216.6",
+    "law_words": "Every insurer shall pay any amount finally agreed upon in settlement of all or part of any claim not later than five business days from the receipt of such agreement by the insurer"
+   },
+   "regulator": {
+    "name": "New York State Department of Financial Services",
+    "phone": "800-342-3736",
+    "url": "https://www.dfs.ny.gov/contact_us"
+   },
+   "note": "The insurer may take longer to decide if it tells you why within 15 business days, and gets 30 business days when it suspects arson.",
+   "page": "https://waterdamagerepair.now/water-damage-restoration/new-york"
+  },
+  {
+   "state": "North Carolina",
+   "state_code": "NC",
+   "acknowledge": {
+    "days": 30,
+    "day_type": "days",
+    "counted_from": "it receives written or electronic notice of claim",
+    "law": "N.C. Gen. Stat. § 58-3-100(c)",
+    "law_url": "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_58/GS_58-3-100.html",
+    "law_words": "fails to acknowledge a claim within 30 days after receiving written or electronic notice of the claim"
+   },
+   "accept_or_deny": null,
+   "pay": null,
+   "regulator": {
+    "name": "North Carolina Department of Insurance",
+    "phone": "855-408-1212",
+    "url": "https://www.ncdoi.gov/contactscomplaints/assistance-or-file-complaint"
+   },
+   "note": "The state's standard fire insurance policy makes a loss payable 60 days after proof of loss and a written agreement or appraisal award.",
+   "page": "https://waterdamagerepair.now/water-damage-restoration/north-carolina"
+  },
+  {
+   "state": "North Dakota",
+   "state_code": "ND",
+   "acknowledge": null,
+   "accept_or_deny": null,
+   "pay": null,
+   "regulator": {
+    "name": "North Dakota Insurance Department",
+    "phone": "701-328-2440",
+    "url": "https://www.insurance.nd.gov/consumers/complaints"
+   },
+   "note": null,
+   "page": "https://waterdamagerepair.now/water-damage-restoration/north-dakota"
+  },
+  {
+   "state": "Ohio",
+   "state_code": "OH",
+   "acknowledge": {
+    "days": 15,
+    "day_type": "days",
+    "counted_from": "you report the claim",
+    "law": "Ohio Adm. Code 3901-1-54(F)(2)",
+    "law_url": "https://codes.ohio.gov/ohio-administrative-code/rule-3901-1-54",
+    "law_words": "An insurer shall acknowledge the receipt of a claim within fifteen days of receiving such notification."
+   },
+   "accept_or_deny": {
+    "days": 21,
+    "day_type": "days",
+    "counted_from": "it receives your proof of loss",
+    "law": "Ohio Adm. Code 3901-1-54(G)(1)",
+    "law_url": "https://codes.ohio.gov/ohio-administrative-code/rule-3901-1-54",
+    "law_words": "An insurer shall within twenty-one days of the receipt of properly executed proof(s) of loss decide whether to accept or deny such claim(s)."
+   },
+   "pay": {
+    "days": 10,
+    "day_type": "days",
+    "counted_from": "it accepts your claim",
+    "law": "Ohio Adm. Code 3901-1-54(G)(6)",
+    "law_url": "https://codes.ohio.gov/ohio-administrative-code/rule-3901-1-54",
+    "law_words": "An insurer shall tender payment to a first party claimant no later than ten days after acceptance of a claim if the amount of the claim is determined and is not in dispute"
+   },
+   "regulator": {
+    "name": "Ohio Department of Insurance",
+    "phone": "800-686-1526",
+    "url": "https://insurance.ohio.gov/consumers"
+   },
+   "note": "The insurer may take longer to decide if it explains why within 21 days, and the 10-day payment limit covers only undisputed, determined amounts.",
+   "page": "https://waterdamagerepair.now/water-damage-restoration/ohio"
+  },
+  {
+   "state": "Oklahoma",
+   "state_code": "OK",
+   "acknowledge": {
+    "days": 30,
+    "day_type": "days",
+    "counted_from": "you report the claim",
+    "law": "36 O.S. § 1250.6(A)",
+    "law_url": "https://www.oscn.net/applications/oscn/DeliverDocument.asp?CiteID=86447",
+    "law_words": "Every property and casualty insurer, within thirty (30) days after receiving notification of a claim, shall acknowledge the receipt of such notification"
+   },
+   "accept_or_deny": {
+    "days": 60,
+    "day_type": "days",
+    "counted_from": "it receives your properly completed proof of loss",
+    "law": "36 O.S. § 1250.7(A)",
+    "law_url": "https://www.oscn.net/applications/oscn/DeliverDocument.asp?CiteID=86448",
+    "law_words": "Within sixty (60) days after receipt by a property and casualty insurer of properly executed proofs of loss, the first party claimant shall be advised of the acceptance or denial"
+   },
+   "pay": null,
+   "regulator": {
+    "name": "Oklahoma Insurance Department",
+    "phone": "800-522-0071",
+    "url": "https://www.oid.ok.gov/consumers/"
+   },
+   "note": "The insurer may say it needs more time, with investigation generally capped at 120 days, and a Governor-declared catastrophe can add 20 days.",
+   "page": "https://waterdamagerepair.now/water-damage-restoration/oklahoma"
+  },
+  {
+   "state": "Oregon",
+   "state_code": "OR",
+   "acknowledge": {
+    "days": 30,
+    "day_type": "days",
+    "counted_from": "you report the claim",
+    "law": "OAR 836-080-0225(1)",
+    "law_url": "https://oregon.public.law/rules/oar_836-080-0225",
+    "law_words": "Not later than the 30th day after receipt of notification of claim, acknowledge the notification or pay the claim."
+   },
+   "accept_or_deny": {
+    "days": 30,
+    "day_type": "days",
+    "counted_from": "it receives your completed proof of loss",
+    "law": "OAR 836-080-0235(1)",
+    "law_url": "https://oregon.public.law/rules/oar_836-080-0235",
+    "law_words": "An insurer shall, not later than the 30th day after its receipt of properly executed proofs of loss from a first party claimant, advise the claimant of the acceptance or denial of the claim."
+   },
+   "pay": null,
+   "regulator": {
+    "name": "Oregon Division of Financial Regulation",
+    "phone": "888-877-4894",
+    "url": "https://dfr.oregon.gov/help/complaints-licenses/Pages/file-complaint.aspx"
+   },
+   "note": "The insurer may take longer to decide if it gives its reason within 30 days, then writes again at least every 45 to 90 days.",
+   "page": "https://waterdamagerepair.now/water-damage-restoration/oregon"
+  },
+  {
+   "state": "Pennsylvania",
+   "state_code": "PA",
+   "acknowledge": {
+    "days": 10,
+    "day_type": "working days",
+    "counted_from": "it gets notice of your claim",
+    "law": "31 Pa. Code § 146.5(a)",
+    "law_url": "https://www.pacodeandbulletin.gov/Display/pacode?file=/secure/pacode/data/031/chapter146/s146.5.html",
+    "law_words": "Every insurer, upon receiving notification of a claim, shall, within 10 working days, acknowledge the receipt of the notice unless payment is made within the period of time."
+   },
+   "accept_or_deny": {
+    "days": 15,
+    "day_type": "working days",
+    "counted_from": "it gets your properly completed proof of loss",
+    "law": "31 Pa. Code § 146.7(a)(1)",
+    "law_url": "https://www.pacodeandbulletin.gov/Display/pacode?file=/secure/pacode/data/031/chapter146/s146.7.html",
+    "law_words": "Within 15 working days after receipt by the insurer of properly executed proofs of loss, the first-party claimant shall be advised of the acceptance or denial of the claim by the insurer."
+   },
+   "pay": null,
+   "regulator": {
+    "name": "Pennsylvania Insurance Department",
+    "phone": "877-881-6388",
+    "url": "https://www.pa.gov/agencies/insurance/contact-us"
+   },
+   "note": "If the insurer needs more time to decide, it must tell you why within those 15 working days and keep updating you in writing.",
+   "page": "https://waterdamagerepair.now/water-damage-restoration/pennsylvania"
+  },
+  {
+   "state": "Rhode Island",
+   "state_code": "RI",
+   "acknowledge": {
+    "days": 15,
+    "day_type": "days",
+    "counted_from": "it gets notice of your claim",
+    "law": "230-RICR-20-40-2.6(A)",
+    "law_url": "https://rules.sos.ri.gov/regulations/part/230-20-40-2",
+    "law_words": "Every insurer, upon receiving notification of claim shall, within fifteen (15) days acknowledge the receipt of such notice in writing unless payment is made within that period of time."
+   },
+   "accept_or_deny": {
+    "days": 21,
+    "day_type": "days",
+    "counted_from": "it gets your properly completed proof of loss",
+    "law": "230-RICR-20-40-2.7(A)",
+    "law_url": "https://rules.sos.ri.gov/regulations/part/230-20-40-2",
+    "law_words": "Within twenty-one (21) days after receipt by the insurer of properly executed proofs of loss, the first party claimant shall be advised of the acceptance or denial of the claim by the Insurer."
+   },
+   "pay": {
+    "days": 30,
+    "day_type": "days",
+    "counted_from": "it agrees it owes an undisputed amount",
+    "law": "230-RICR-20-40-2.7(F)",
+    "law_url": "https://rules.sos.ri.gov/regulations/part/230-20-40-2",
+    "law_words": "shall tender payment of all claims in which damages are not in dispute within thirty (30) days of affirmation of liability."
+   },
+   "regulator": {
+    "name": "Rhode Island Department of Business Regulation, Insurance Division",
+    "phone": "401-462-9520",
+    "url": "https://web.archive.org/web/2026/https://dbr.ri.gov/insurance/consumers"
+   },
+   "note": "The insurer may take longer to decide if it tells you why within those 21 days.",
+   "page": "https://waterdamagerepair.now/water-damage-restoration/rhode-island"
+  },
+  {
+   "state": "South Carolina",
+   "state_code": "SC",
+   "acknowledge": null,
+   "accept_or_deny": null,
+   "pay": null,
+   "regulator": {
+    "name": "South Carolina Department of Insurance",
+    "phone": "803-737-6180",
+    "url": "https://doi.sc.gov/Consumer"
+   },
+   "note": null,
+   "page": "https://waterdamagerepair.now/water-damage-restoration/south-carolina"
+  },
+  {
+   "state": "South Dakota",
+   "state_code": "SD",
+   "acknowledge": {
+    "days": 30,
+    "day_type": "days",
+    "counted_from": "you contact it about your claim",
+    "law": "S.D. Codified Laws § 58-33-67(1)",
+    "law_url": "https://sdlegislature.gov/api/Statutes/58-33-67.html?all=true",
+    "law_words": "Failing to acknowledge and act within thirty days upon communications with respect to claims arising under insurance policies"
+   },
+   "accept_or_deny": null,
+   "pay": null,
+   "regulator": {
+    "name": "South Dakota Division of Insurance",
+    "phone": "605-773-3563",
+    "url": "https://dlr.sd.gov/insurance/default.aspx"
+   },
+   "note": null,
+   "page": "https://waterdamagerepair.now/water-damage-restoration/south-dakota"
+  },
+  {
+   "state": "Tennessee",
+   "state_code": "TN",
+   "acknowledge": {
+    "days": 30,
+    "day_type": "days",
+    "counted_from": "it gets notice of your claim",
+    "law": "Tenn. Comp. R. & Regs. 0780-01-05-.07(1)",
+    "law_url": "https://www.law.cornell.edu/regulations/tennessee/Tenn-Comp-R-Regs-0780-01-05-.07",
+    "law_words": "shall, within thirty (30) days, acknowledge the receipt of such notice unless payment is made within that period of time."
+   },
+   "accept_or_deny": {
+    "days": 60,
+    "day_type": "days",
+    "counted_from": "it gets your proof of loss and documents",
+    "law": "Tenn. Comp. R. & Regs. 0780-01-05-.08(1)",
+    "law_url": "https://www.law.cornell.edu/regulations/tennessee/Tenn-Comp-R-Regs-0780-01-05-.08",
+    "law_words": "Within sixty (60) days after receipt by the insurer of properly completed and executed proofs of loss and such information or documents required under the policy, the first party claimant shall be advised of the acceptance or denial of liability for the claim by the insurer."
+   },
+   "pay": {
+    "days": 30,
+    "day_type": "days",
+    "counted_from": "it accepts that it owes the claim",
+    "law": "Tenn. Comp. R. & Regs. 0780-01-05-.08(6)",
+    "law_url": "https://www.law.cornell.edu/regulations/tennessee/Tenn-Comp-R-Regs-0780-01-05-.08",
+    "law_words": "The insurer shall tender payment within thirty (30) days of affirmation of liability, if the amount of the claim is determined and not in dispute"
+   },
+   "regulator": {
+    "name": "Tennessee Department of Commerce and Insurance",
+    "phone": "800-342-4029",
+    "url": "https://web.archive.org/web/2025/https://www.tn.gov/commerce/insurance/consumer-resources/file-a-complaint.html"
+   },
+   "note": "The insurer may take longer to decide if it tells you why within 60 days, and the 30-day payment rule covers only an amount that is settled and not disputed.",
+   "page": "https://waterdamagerepair.now/water-damage-restoration/tennessee"
+  },
+  {
+   "state": "Texas",
+   "state_code": "TX",
+   "acknowledge": {
+    "days": 15,
+    "day_type": "days",
+    "counted_from": "it gets your written notice of claim",
+    "law": "Tex. Ins. Code § 542.055(a)",
+    "law_url": "https://tcss.legis.texas.gov/resources/IN/htm/IN.542.htm",
+    "law_words": "Not later than the 15th day or, if the insurer is an eligible surplus lines insurer, the 30th business day after the date an insurer receives notice of a claim"
+   },
+   "accept_or_deny": {
+    "days": 15,
+    "day_type": "business days",
+    "counted_from": "it has every document it asked you for",
+    "law": "Tex. Ins. Code § 542.056(a)",
+    "law_url": "https://tcss.legis.texas.gov/resources/IN/htm/IN.542.htm",
+    "law_words": "an insurer shall notify a claimant in writing of the acceptance or rejection of a claim not later than the 15th business day after the date the insurer receives all items, statements, and forms required by the insurer"
+   },
+   "pay": {
+    "days": 5,
+    "day_type": "business days",
+    "counted_from": "it tells you it will pay",
+    "law": "Tex. Ins. Code § 542.057(a)",
+    "law_url": "https://www.opic.texas.gov/news/when-will-my-claim-get-paid/",
+    "law_words": "Your company must pay within 5 business days after they let you know your claim is approved."
+   },
+   "regulator": {
+    "name": "Texas Department of Insurance",
+    "phone": "800-252-3439",
+    "url": "https://web.archive.org/web/2026/https://www.tdi.texas.gov/consumer/index.html"
+   },
+   "note": "The insurer can take up to 45 more days to decide if it tells you why. A weather catastrophe the state declares adds 15 days, and surplus lines insurers (those the state does not license) get longer to answer and pay.",
+   "page": "https://waterdamagerepair.now/water-damage-restoration/texas"
+  },
+  {
+   "state": "Utah",
+   "state_code": "UT",
+   "acknowledge": {
+    "days": 15,
+    "day_type": "days",
+    "counted_from": "it gets notice of your loss",
+    "law": "Utah Admin. Code R590-190-6(1)",
+    "law_url": "https://www.law.cornell.edu/regulations/utah/Utah-Admin-Code-R590-190-6",
+    "law_words": "An insurer shall acknowledge receiving a notice of loss within 15 days of receipt unless:"
+   },
+   "accept_or_deny": {
+    "days": 30,
+    "day_type": "days",
+    "counted_from": "it gets your complete proof of loss",
+    "law": "Utah Admin. Code R590-190-10(2)(a)",
+    "law_url": "https://www.law.cornell.edu/regulations/utah/Utah-Admin-Code-R590-190-10",
+    "law_words": "Within 30 days after receiving a complete proof of loss, an insurer shall complete its investigation of the claim and shall notify the first party claimant of its acceptance or denial of the claim"
+   },
+   "pay": {
+    "days": 30,
+    "day_type": "days",
+    "counted_from": "it gets written proof of loss and amount",
+    "law": "Utah Admin. Code R590-190-9(21)",
+    "law_url": "https://www.law.cornell.edu/regulations/utah/Utah-Admin-Code-R590-190-9",
+    "law_words": "failing to deliver or mail the amount owed on a first party or third party claim within 30 days after the insurer receives written proof of a covered loss and its amount"
+   },
+   "regulator": {
+    "name": "Utah Insurance Department",
+    "phone": "801-957-9305",
+    "url": "https://insurance.utah.gov/contact/"
+   },
+   "note": "The 30-day decision limit does not apply if the investigation cannot reasonably be finished in that time, but the insurer must then tell you why.",
+   "page": "https://waterdamagerepair.now/water-damage-restoration/utah"
+  },
+  {
+   "state": "Vermont",
+   "state_code": "VT",
+   "acknowledge": {
+    "days": 10,
+    "day_type": "business days",
+    "counted_from": "it gets notice of your claim",
+    "law": "Vt. Reg. I-79-2 § 5(A)",
+    "law_url": "https://dfr.vermont.gov/reg-bul-ord/fair-claims-practices",
+    "law_words": "shall mail or orally acknowledge receipt of the claim notice directly to the claimant, within ten (10) business days."
+   },
+   "accept_or_deny": {
+    "days": 15,
+    "day_type": "business days",
+    "counted_from": "it gets your properly completed proof of loss",
+    "law": "Vt. Reg. I-79-2 § 6(A)",
+    "law_url": "https://dfr.vermont.gov/reg-bul-ord/fair-claims-practices",
+    "law_words": "Within fifteen (15) business days after receipt by the insurer of properly executed proofs of loss, the first party claimant shall be advised of the acceptance or denial of the claim by the insurer."
+   },
+   "pay": {
+    "days": 10,
+    "day_type": "business days",
+    "counted_from": "you and it agree on the settlement",
+    "law": "Vt. Reg. I-79-2 § 6(G); 8 V.S.A. § 3665a(b)",
+    "law_url": "https://dfr.vermont.gov/reg-bul-ord/fair-claims-practices",
+    "law_words": "After settlement has been agreed upon, insurer shall mail payment in amount agreed to claimant and/or loss payee within ten (10) business days"
+   },
+   "regulator": {
+    "name": "Vermont Department of Financial Regulation",
+    "phone": "800-964-1784",
+    "url": "https://dfr.vermont.gov/insurance"
+   },
+   "note": "The insurer may take longer to decide if it tells you why within those 15 business days.",
+   "page": "https://waterdamagerepair.now/water-damage-restoration/vermont"
+  },
+  {
+   "state": "Virginia",
+   "state_code": "VA",
+   "acknowledge": {
+    "days": 15,
+    "day_type": "days",
+    "counted_from": "it gets notice of your claim",
+    "law": "14VAC5-400-50(A)",
+    "law_url": "https://law.lis.virginia.gov/admincode/title14/agency5/chapter400/section50/",
+    "law_words": "An insurer, upon receiving notification of a claim shall, within 15 calendar days, acknowledge the receipt of such notice to the claimant unless payment is made within such period of time"
+   },
+   "accept_or_deny": {
+    "days": 15,
+    "day_type": "days",
+    "counted_from": "it gets your properly completed proof of loss",
+    "law": "14VAC5-400-60(A)",
+    "law_url": "https://law.lis.virginia.gov/admincode/title14/agency5/chapter400/section60/",
+    "law_words": "Within 15 calendar days after receipt by the insurer of any required properly executed proof of loss, a first party claimant shall be advised of the acceptance or denial of the claim by the insurer."
+   },
+   "pay": null,
+   "regulator": {
+    "name": "Virginia State Corporation Commission, Bureau of Insurance",
+    "phone": "877-310-6560",
+    "url": "https://web.archive.org/web/2025/https://www.scc.virginia.gov/media/sccvirginiagov-home/consumer-home/insurance/property-amp-casualty/disaster-readiness/ho_dis.pdf"
+   },
+   "note": "The insurer may take longer to decide if it tells you why within those 15 days.",
+   "page": "https://waterdamagerepair.now/water-damage-restoration/virginia"
+  },
+  {
+   "state": "Washington",
+   "state_code": "WA",
+   "acknowledge": {
+    "days": 10,
+    "day_type": "business days",
+    "counted_from": "it gets notice of your claim",
+    "law": "WAC 284-30-360(1)",
+    "law_url": "https://app.leg.wa.gov/WAC/default.aspx?cite=284-30-360",
+    "law_words": "Within 10 business days after receiving a notification of claim under an individual insurance policy"
+   },
+   "accept_or_deny": {
+    "days": 30,
+    "day_type": "days",
+    "counted_from": "it gets notice of your claim",
+    "law": "WAC 284-30-380(1)",
+    "law_url": "https://app.leg.wa.gov/WAC/default.aspx?cite=284-30-380",
+    "law_words": "Within 30 calendar days after receipt by the insurer of a notification of claim, the insurer must notify the first party claimant whether the claim has been accepted or denied."
+   },
+   "pay": {
+    "days": 15,
+    "day_type": "business days",
+    "counted_from": "it receives your signed release or settlement papers",
+    "law": "WAC 284-30-330(16)",
+    "law_url": "https://app.leg.wa.gov/WAC/default.aspx?cite=284-30-330",
+    "law_words": "in payment of a settled claim within 15 business days after receipt by the insurer or its attorney of properly executed releases or other settlement documents are not acceptable."
+   },
+   "regulator": {
+    "name": "Washington State Office of the Insurance Commissioner",
+    "phone": "800-562-6900",
+    "url": "https://www.insurance.wa.gov/"
+   },
+   "note": "The insurer may take longer to decide if it tells you why within those 30 days.",
+   "page": "https://waterdamagerepair.now/water-damage-restoration/washington"
+  },
+  {
+   "state": "West Virginia",
+   "state_code": "WV",
+   "acknowledge": {
+    "days": 15,
+    "day_type": "working days",
+    "counted_from": "it gets notice of your claim",
+    "law": "W. Va. Code R. § 114-14-5.1",
+    "law_url": "https://www.law.cornell.edu/regulations/west-virginia/W-Va-C-S-R-SS-114-14-5",
+    "law_words": "Every insurer, upon receiving notification of a claim shall, within fifteen (15) working days, acknowledge the receipt of such notice"
+   },
+   "accept_or_deny": {
+    "days": 10,
+    "day_type": "working days",
+    "counted_from": "it finishes investigating your claim",
+    "law": "W. Va. Code R. § 114-14-6.3",
+    "law_url": "https://www.law.cornell.edu/regulations/west-virginia/W-Va-C-S-R-SS-114-14-6",
+    "law_words": "Within ten (10) working days of completing its investigation, the insurer shall deny the claim in writing or make a written offer"
+   },
+   "pay": {
+    "days": 15,
+    "day_type": "working days",
+    "counted_from": "you and it agree on the amount",
+    "law": "W. Va. Code R. § 114-14-6.11",
+    "law_url": "https://www.law.cornell.edu/regulations/west-virginia/W-Va-C-S-R-SS-114-14-6",
+    "law_words": "shall pay any amount finally agreed upon in settlement of all or part of any claim not later than fifteen (15) working days from the receipt of such agreement"
+   },
+   "regulator": {
+    "name": "West Virginia Offices of the Insurance Commissioner",
+    "phone": "888-879-9842",
+    "url": "https://web.archive.org/web/2026/https://www.wvinsurance.gov/Consumer_Services"
+   },
+   "note": "The investigation has no fixed end, but if a decision takes more than 30 days after your proof of loss the insurer must explain why in writing.",
+   "page": "https://waterdamagerepair.now/water-damage-restoration/west-virginia"
+  },
+  {
+   "state": "Wisconsin",
+   "state_code": "WI",
+   "acknowledge": {
+    "days": 10,
+    "day_type": "days",
+    "counted_from": "it receives your message about the claim",
+    "law": "Wis. Admin. Code Ins 6.11(4), (3)(a)1.",
+    "law_url": "https://www.law.cornell.edu/regulations/wisconsin/Wis-Admin-Code-SS-Ins-6-11",
+    "law_words": "the terms \"prompt\" and \"promptly\" as used in this rule shall mean responsive action within 10 consecutive days from receipt of a communication concerning a claim."
+   },
+   "accept_or_deny": null,
+   "pay": {
+    "days": 30,
+    "day_type": "days",
+    "counted_from": "it gets written proof of loss and amount",
+    "law": "Wis. Stat. § 628.46(1)-(2)",
+    "law_url": "https://web.archive.org/web/2026/http://docs.legis.wisconsin.gov/document/statutes/628.46",
+    "law_words": "A claim shall be overdue if not paid within 30 days after the insurer is furnished written notice of the fact of a covered loss and of the amount of the loss."
+   },
+   "regulator": {
+    "name": "Office of the Commissioner of Insurance",
+    "phone": "800-236-8517",
+    "url": "https://oci.wi.gov/"
+   },
+   "note": "The 30 days also wait for any proof of loss your policy requires, and payment is not overdue while the insurer has reasonable proof it does not owe it.",
+   "page": "https://waterdamagerepair.now/water-damage-restoration/wisconsin"
+  },
+  {
+   "state": "Wyoming",
+   "state_code": "WY",
+   "acknowledge": null,
+   "accept_or_deny": {
+    "days": 45,
+    "day_type": "days",
+    "counted_from": "it receives your claim and supporting bills",
+    "law": "Wyo. Stat. § 26-15-124(b)",
+    "law_url": "https://wyoleg.gov/statutes/compress/title26.pdf",
+    "law_words": "Claims for benefits under a property or casualty insurance policy shall be rejected or accepted and paid by the insurer or its agent designated to receive those claims within forty-five (45) days after receipt of the claim and supporting bills."
+   },
+   "pay": {
+    "days": 45,
+    "day_type": "days",
+    "counted_from": "it receives your claim and supporting bills",
+    "law": "Wyo. Stat. § 26-15-124(b)",
+    "law_url": "https://wyoleg.gov/statutes/compress/title26.pdf",
+    "law_words": "Claims for benefits under a property or casualty insurance policy shall be rejected or accepted and paid by the insurer or its agent designated to receive those claims within forty-five (45) days after receipt of the claim and supporting bills."
+   },
+   "regulator": {
+    "name": "Wyoming Department of Insurance",
+    "phone": "307-777-7402",
+    "url": "https://doi.wyo.gov/"
+   },
+   "note": null,
+   "page": "https://waterdamagerepair.now/water-damage-restoration/wyoming"
+  }
+ ]
+}

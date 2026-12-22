@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "Please credit WaterDamageRepair.Now and link to the page below."
+title: "Home insurance claim deadlines by US state"
+type: dataset
+authors:
+  - name: "WaterDamageRepair.Now"
+date-released: "2026-12-22"
+license: CC-BY-4.0
+url: "https://waterdamagerepair.now/insurance/claim-deadlines"
